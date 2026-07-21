@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(python -c \"import aiomysql; print\\('aiomysql OK'\\)\")",
+      "Bash(pip list *)",
+      "Bash(D:/Miniconda3/envs/backend/python.exe d:/workspace/dianshang/Backend/test_db_conn.py)",
+      "Bash(D:/Miniconda3/envs/backend/python.exe -c \"import sqlalchemy; print\\(sqlalchemy.__version__\\)\")",
+      "Bash(D:/Miniconda3/envs/backend/python.exe -m app.db.init_db)"
+    ]
+  }
+}
